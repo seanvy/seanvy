@@ -1,4 +1,4 @@
-### Hi, I'm Sean 👋
+### Hi, I'm seanvy 👋
 
 AI Infrastructure Engineer focusing on **LLM inference, RL systems, and GPU kernel optimization**.
 
